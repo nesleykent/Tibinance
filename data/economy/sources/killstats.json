@@ -12,9 +12,9 @@
   {
    "id": "current",
    "repo": "tibiamaps/tibia-kill-stats",
-   "commit": "2456ae3bc97ef6c6032038df239c8ec41f6a3b4c",
-   "committedAt": "2026-12-06T11:00:07Z",
-   "files": 32896
+   "commit": "54f697c630ef9352c4566de1b55ea9688c130bab",
+   "committedAt": "2026-12-08T13:45:06Z",
+   "files": 33076
   }
  ],
  "races": 1780,
@@ -176,7 +176,7 @@
    "sourceKey": "97f0fc58edfda1c4d53763a1671c0f480cf94e6aa0005790096902333b96f678"
   },
   "2026-12": {
-   "sourceKey": "75e6a431029747e4b359d5c4d4562934b1a1e8d40794c5e7abdadc4e673309e8"
+   "sourceKey": "6c051316a785b35f439429a273fa7c8fd0fac5207fc92f2c058178a5d1bccd15"
   }
  },
  "conflicts": [],
@@ -7950,6 +7950,16 @@
    "at": "2026-12-06T11:00:07Z",
    "upstream": "current",
    "commit": "2456ae3bc97ef6c6032038df239c8ec41f6a3b4c"
+  },
+  "2026-12-07": {
+   "at": "2026-12-07T12:13:56Z",
+   "upstream": "current",
+   "commit": "1f8e0f2ac8e8e38807ed352c2ea8be3baf32dd57"
+  },
+  "2026-12-08": {
+   "at": "2026-12-08T13:45:06Z",
+   "upstream": "current",
+   "commit": "54f697c630ef9352c4566de1b55ea9688c130bab"
   }
  },
  "worlds": {
@@ -8520,8 +8530,8 @@
   "Antica": {
    "dir": "antica",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -8894,9 +8904,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "402560b4e744989951ec5643215d24d90429adb5c0a1c0d4cea900dd62704247",
-     "partition": "d5f4eb14e9967ad0217687550254cfd2327f1c4788864199a99254aff4dd5a6e",
-     "days": 6,
+     "source": "5ae7ddc620ea51d90a1e0460ab99ddc7ac3dcc1eb66b03c557c297384220ef51",
+     "partition": "89a7a55e12ea91fda837a0d391dcee0ed917756ed58fc837161ab691d9e5b6a6",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -9012,8 +9022,8 @@
   "Astera": {
    "dir": "astera",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -9386,9 +9396,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "155458adff320711b79bc13a5099f129c9e276bd31680c5ad068d6b0efa7e1c5",
-     "partition": "f0b8f6cbc39144a1563fbe5b6fcd81c015bb24a661ea0a0285a6971d4559e566",
-     "days": 6,
+     "source": "5ea37729c7085df6740bfa20576702548e449b42e39ce8ac8c6f4d250749ad10",
+     "partition": "0184be8c877f6538f8412107d926a89f4dd60daa6e03b1d84ec10a19f879940d",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -9812,8 +9822,8 @@
   "Belobra": {
    "dir": "belobra",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -10186,9 +10196,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "45a2600fe6e76f3dc6b41e37c102d716a607e54ac83dd23a5218f126c2dd34fc",
-     "partition": "14a99ae6dec4d942ff76d0c0ff09a19aff3681ca3fa8cfe8020666594b6aebe6",
-     "days": 6,
+     "source": "84d492d0c2d8814d5eab2deac053356e4942e4bd2cfaaf7067f8792eec44b58d",
+     "partition": "84683625e22bf795b9e6046eda3ea00a39a5da58c07feb2d0a44cb84ce493a51",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -10489,8 +10499,8 @@
   "Bona": {
    "dir": "bona",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -10863,9 +10873,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "048f97673631645f633a84dff5730666d5a5637ff882676cd618d4ee4d61e2f6",
-     "partition": "f315bb75d67442a886e6e56b47754da6d7c36c3f6f4633f0896f488d3f2a1f29",
-     "days": 6,
+     "source": "ec6e43de7b8af8c98acc1b948fc86f869f1681931dd2b26d715bc3ae18f0c34b",
+     "partition": "dc94846f500f2961de0492930121f40dc745d6a2e41a9b9a57b526186a3d3a7c",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -11148,8 +11158,8 @@
   "Calmera": {
    "dir": "calmera",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -11522,9 +11532,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "35b9dd0321ca1721f54b7331d6fc181fd19d0367c96bf1a4ecfa67f591a8aab8",
-     "partition": "ff10d0efb1cadff1be3682a6de5b8403747027bf7ed6793bd46a0e2cd2bc79cd",
-     "days": 6,
+     "source": "ee353d7b22bc512f1a231487b1063dc63f9493e0503aadebe448977de95d1b18",
+     "partition": "9ac34b5b7fae28cbf3be04d482bb077d378700d189dbadb1514396742fa0ff52",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -11903,8 +11913,8 @@
   "Celebra": {
    "dir": "celebra",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -12277,9 +12287,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "331dc0f2dee71aba54df8f28aa12020043daf9bb2a6f93439f8139098601586a",
-     "partition": "b36c5bc9f5ae2560f4dc11f531fb34f87c02b84f1ece5772b1470ea709768fdf",
-     "days": 6,
+     "source": "54a129478cb4042304095a477588c07664b1a40a23e3b334bc2e81e3ff528da2",
+     "partition": "35d2198f5aff2c6e5f6359da87d02658299ba1e5a3b22e743b304116e6f699d0",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -12289,8 +12299,8 @@
   "Celesta": {
    "dir": "celesta",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -12663,9 +12673,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "c5c1bf294659c1e0ec8546d61916972b864067cd208f42a01f00adcea9ed7b91",
-     "partition": "3f9475a4c58c7ee51c0f80d305326c9a7a8bf93fe0a78f06e56522cc3ebefbfa",
-     "days": 6,
+     "source": "d7657affcc8835261b64c17ec24c4b4e101acc36a28c7196337ba67a4f71812d",
+     "partition": "ff156071a41fa73a50386a8c1a6377bce4582bb3febec564444d8594ea2ad625",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -12764,8 +12774,8 @@
   "Collabra": {
    "dir": "collabra",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -13138,9 +13148,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "81e0f600c37907c197ce8f2f61c669fc5b964f164a719259bb62f289d752d667",
-     "partition": "2d1b5c43e631186d3927ec933fd0105aa124764476b6a5f9c422703717b074c8",
-     "days": 6,
+     "source": "fbc0ac412cf83546c01f5e5762f4edf16a7d0144f36084be8748dd41975645c5",
+     "partition": "d58cb49e102123d3d664fbc12ff5f2361b9e5b5acf9569bd404a205f2d890ebe",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -13352,8 +13362,8 @@
   "Descubra": {
    "dir": "descubra",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -13726,9 +13736,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "c9841a2a637dc6410f479741e66e74d91461b75e861d7257196f466a080e432f",
-     "partition": "d3917a66395a6145852f6383cdcd6cc8a2f5cbe0f4bb2a429e79242be9d7db4b",
-     "days": 6,
+     "source": "8921222b447627a952b41e85cbe32925e627a0f666e116ddddc8893f3381047f",
+     "partition": "f9fb2df4b9737bd9033f18d24ef52f23557dc1dd6ec63bbc7a2bdadacc46867c",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -13738,8 +13748,8 @@
   "Deslumbra": {
    "dir": "deslumbra",
    "first": "2026-10-27",
-   "last": "2026-12-06",
-   "files": 40,
+   "last": "2026-12-08",
+   "files": 42,
    "missing": [],
    "recovered": [
     {
@@ -13761,9 +13771,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "3bce31b5699c3350faaa962b44540a4fecb9bb6913ec5f9cf15107c677eba3c7",
-     "partition": "0eaef27781aa9b0a950b4b55def019ea4654350daa0fe68ae76d399540dbf3ca",
-     "days": 6,
+     "source": "cec4df39e40e18aac452fc7e6301c37c2f9dfee5afcece6c7d76284b424ebdfd",
+     "partition": "44827cc658e3ca9e246f47fabb457ca00b57d9d0c404e99b24d2c44baa2cacf8",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -13773,8 +13783,8 @@
   "Dia": {
    "dir": "dia",
    "first": "2023-02-09",
-   "last": "2026-12-06",
-   "files": 1385,
+   "last": "2026-12-08",
+   "files": 1387,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -14111,9 +14121,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "ff6ad51358f0552abd56876331740906cb5350827bad796ffa012ad492ad3b9d",
-     "partition": "90c793d5a21b5356a6f17c47275058ad745ec4a0f2a5eeadbe9369ae0161f2ce",
-     "days": 6,
+     "source": "a2893bbe65bc17147e643bdb780111ada7d2f0730b92a1cafb9754016267d70d",
+     "partition": "a708599c69145c7c19da7e37544230dee0dfc7f875c7ee97fd47d2a2b01549f1",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -14342,8 +14352,8 @@
   "Dracobra": {
    "dir": "dracobra",
    "first": "2025-10-30",
-   "last": "2026-12-06",
-   "files": 397,
+   "last": "2026-12-08",
+   "files": 399,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -14453,9 +14463,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "8164949a319c9320f6b16b53e2d5233fff3f4f091c13763953d5b339ee4db82d",
-     "partition": "a03feebb5ad474196e1b5d8ee1124740f13b2dc7c13c5c18fa17b8bbcd433d68",
-     "days": 6,
+     "source": "2065fafdb2b932b1db5b2892dfe0784771719937efaba63d8bb620183c7438fb",
+     "partition": "6c20428696e6e1920f24b3c617e54d4a0cf1d3ec9ba9ce95fbf6a59b4fd96f21",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -14465,8 +14475,8 @@
   "Eclipta": {
    "dir": "eclipta",
    "first": "2025-11-07",
-   "last": "2026-12-06",
-   "files": 389,
+   "last": "2026-12-08",
+   "files": 391,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -14570,9 +14580,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "83658942e7fdc7fdc4c586fc1d552e4f35a6cbeb0c1da0369ae2dab38b04b470",
-     "partition": "5e8c1183712082713a81bbad0d77ee9e6bfdfd461995bab659b8b5464282a996",
-     "days": 6,
+     "source": "bd5aaea4f59c43be7c6ef63a6b0b5ef75e8419982d6796a236fceffc822a55fb",
+     "partition": "4ec632bf300173b227d8bc9bff762663e08e5705a85f72f45f5ff0067108114a",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -14582,8 +14592,8 @@
   "Epoca": {
    "dir": "epoca",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -14956,9 +14966,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "0e134a49142b099fbb90ac5a075aa0705c19150ce1140263ecfd7595d3138c72",
-     "partition": "932e1dc31aa537722b9e17d394e52afcdf5dee8e3218eabbd0d60f87ffa4fdb3",
-     "days": 6,
+     "source": "4da5fa72b00764dcb2fbcc64837fdfac3abca31b8f8ae73bf92a2989d603a14e",
+     "partition": "6c7436ae3237c49a9c088f2dc97141a1e5083cffcbc02e4624f05b68d2a99c3f",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -14968,8 +14978,8 @@
   "Escura": {
    "dir": "escura",
    "first": "2025-08-28",
-   "last": "2026-12-06",
-   "files": 460,
+   "last": "2026-12-08",
+   "files": 462,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -15091,9 +15101,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "9bd9b1e9848ad056aa32b4a4e2853f38b2fc665ddc6d7d93d97c25ebbbb02906",
-     "partition": "c6f2e75e9a8536003e786d317609358037343d8278fdc40ecdb664f38f6c3b48",
-     "days": 6,
+     "source": "a7c768fad48b2443e85e71c9d9eda5ea47c93e08c72930f0a6a0a83cfc2696cd",
+     "partition": "137be911280262543abf1e15ed1809db557477ec362ab982dfadff2f3eeb1284",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -15817,8 +15827,8 @@
   "Farsabra": {
    "dir": "farsabra",
    "first": "2026-10-29",
-   "last": "2026-12-06",
-   "files": 38,
+   "last": "2026-12-08",
+   "files": 40,
    "missing": [],
    "recovered": [
     {
@@ -15840,9 +15850,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "7059a2e887d713cfccca4c6a456fefa2b7776e665d858b92fc0afb213208183e",
-     "partition": "3ff9c9fb2b786ecee94bf5c6ae38cafa881c6b9622e4e59999b523474c75031f",
-     "days": 6,
+     "source": "85664ecd2392411b34e2bb8ff99eaf00d6bde6946e3859362e3c0edbb30435d9",
+     "partition": "56e8ef114b6e95f76f5d27de28475cc7f83c8d988796058695b4e6d821594001",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -15852,8 +15862,8 @@
   "Faunera": {
    "dir": "faunera",
    "first": "2026-10-27",
-   "last": "2026-12-06",
-   "files": 40,
+   "last": "2026-12-08",
+   "files": 42,
    "missing": [],
    "recovered": [
     {
@@ -15875,9 +15885,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "c0bea8e3e193dee0ca57012770e222a3df2ef8d91d13cb7b7163bb979c3b9014",
-     "partition": "1f9c443a1bfde88b9f0280dbed380e7feff0b02e68aa647a5199ec89760963f3",
-     "days": 6,
+     "source": "e0ceabfdd5395198f498479f32618274589e2ae1a4dd4cddf008fef4c3763c87",
+     "partition": "8af411561336de1ae3ca59163de81bf15d2972354fbc67d45d2e70bbb13ca9ef",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -15993,8 +16003,8 @@
   "Ferobra": {
    "dir": "ferobra",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -16367,9 +16377,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "442b4461f013e89721c621dc45ec8a15434c3f2d0e83e34483e110a37b2d3861",
-     "partition": "b10ddc824b3cfa2394f5e65bc29ff9d67aaf6c5e30f3ea768ad25ae448c8a45b",
-     "days": 6,
+     "source": "9d947e6150946fbe13a475b280b4f580e19bb69d8f25a3db4bff651c83d5a161",
+     "partition": "caeb595ea2b2a403c7d58088cd8475e8eb064455d84a9a032b140907703172b8",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -16479,8 +16489,8 @@
   "Firmera": {
    "dir": "firmera",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -16853,9 +16863,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "1ca9b9a2c256df7cb5273404108784fe25e8e9835b060eb332f24b6905620caf",
-     "partition": "077dadc7d00ec50dc28dd00ad9ec0c3d16293eea0e29896d959a9750aa6ba937",
-     "days": 6,
+     "source": "e94011bba2230889f5fd81a6ebf3fcff3cb8ef948b264d49c4d45059c18cc11c",
+     "partition": "6e63cbe8f657b3b9b696086e2e79ab78f561a3dd39ae4c9af8a3ee6e07b07fd9",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -17050,8 +17060,8 @@
   "Floribra": {
    "dir": "floribra",
    "first": "2026-05-21",
-   "last": "2026-12-06",
-   "files": 195,
+   "last": "2026-12-08",
+   "files": 197,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -17113,9 +17123,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "3639f5797ff15f6eeb2daed2ab708dbdb4199b5186ed187af7ee0e28b5d839e9",
-     "partition": "da2aab8b504dad0c51f730c0b6cbbdabf0c68b7277ece690103ac9fcebd7c6aa",
-     "days": 6,
+     "source": "c0ba65860d442b70cc3f5923f431e6f22dff7c8fe038bca1885740ec63bc3bf0",
+     "partition": "b42e89048a61ed52eb0865a14f888034a948da6f07dcb11aac681774da306eec",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -17125,8 +17135,8 @@
   "Gentebra": {
    "dir": "gentebra",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -17499,9 +17509,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "5d6b7e9353a9f334201bd2404fad31365726b1ea5eac8f9312c435f6e9511554",
-     "partition": "c0dc2eaccd519caff839b42d8d40b742f9509f94cccde0d98e7d4c38671c90ca",
-     "days": 6,
+     "source": "0f40b370baf531eea16f89a4f910b23fa389d70715977be52db2db13d44865e9",
+     "partition": "97cf531c9aea89a2ecb967c3a8bb61864090346d541af4669522e236659a8505",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -17511,8 +17521,8 @@
   "Gladera": {
    "dir": "gladera",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -17885,9 +17895,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "f5441a759092b17b035583652f12e6fa5ba1549fa250f31a7a0c1a1ba0c6892c",
-     "partition": "863c97c264c0d691304103b571c5d99fe2ec5c375c6ceace67c0850765db4151",
-     "days": 6,
+     "source": "24ec274a7effc4bf1dfe0e159ff01aa7a3ce70c0cbab28792904317a18dfd2b9",
+     "partition": "1b06d6b6e68f0b752bd3a2077bef18860bd34c67da8aa534854d5057e134ef6b",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -18409,8 +18419,8 @@
   "Harmonia": {
    "dir": "harmonia",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -18783,9 +18793,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "6a42160a34e9e434cc4e5d707ced28d0a7b595faf046f341332e5bed15908dc9",
-     "partition": "84bea6f5f0a71d852f12bd1c8b27fd1d2b9761524c7d89a1953a93d45614b4b8",
-     "days": 6,
+     "source": "da3a5640edb93255a5a4addca18f5e3e5cabf84bc09b060ae068f8f4ef1b40d3",
+     "partition": "8b178577ccf6a85d5d46f06cbac9f1f3b0180f3c6979665958ddc57f60f539dd",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -18795,8 +18805,8 @@
   "Havera": {
    "dir": "havera",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -19169,9 +19179,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "a0ab5459c3bde196cba2717033d1a40e093e6bfac1ad81c54bc84c0611325dc5",
-     "partition": "9974c00742723a6edf6d5aad647f55dea84854193b02dd4a4ad97198f12d3314",
-     "days": 6,
+     "source": "c0306ea1dc96723900f1dae67f71ca8c814516a618de04e1f960eafe748a85ab",
+     "partition": "a5ec12bea392dbb482b36e0adf842a8d091ff7c30d4bdcdf82d9a40311afc353",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -19181,8 +19191,8 @@
   "Honbra": {
    "dir": "honbra",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -19555,9 +19565,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "efb9365ce9658a36e4c73796e11059f7e0af138467eab09bf2f270fe5d966b42",
-     "partition": "78644f54d6044cec245f8cc94bcc5ff66e927835e38ec4dd4c97e077105400f1",
-     "days": 6,
+     "source": "37c544e1d88b7981044ee03b6d1e715f4638f6ef2042abe4cd0c46b3d593dd22",
+     "partition": "0eca86cc6236111443f4064dd301e932bfd38ff3e0fd1a8699bbf5d3c0c5882f",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -19567,8 +19577,8 @@
   "Hostera": {
    "dir": "hostera",
    "first": "2025-10-30",
-   "last": "2026-12-06",
-   "files": 397,
+   "last": "2026-12-08",
+   "files": 399,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -19678,9 +19688,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "dc8e4936bb2d0c836b818932c106b5b6d03cf9e7fa4c89f335a14dc014f1940f",
-     "partition": "c407040e920e0edb79029fc2475de1be1b808047c666ba4fd40ba9fd1d4bc955",
-     "days": 6,
+     "source": "28ae80913d4249adbe18754e03e1eca187ff8bea418b500b4b7bf1ae61315b19",
+     "partition": "4e2470ae621147364c750c8c2d62c2100af01e30a291839c696b83ffa5ad2a3e",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -19690,8 +19700,8 @@
   "Idyllia": {
    "dir": "idyllia",
    "first": "2025-10-30",
-   "last": "2026-12-06",
-   "files": 397,
+   "last": "2026-12-08",
+   "files": 399,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -19801,9 +19811,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "28cc53a60559951961adde721ddb22232aafa617f7f2aa4e946366a1328ddaa6",
-     "partition": "4688f35173f824e5abda5458c262ef8ba88fbbf437e54f432f61d4f1765d18e6",
-     "days": 6,
+     "source": "15e5c583bbb80f44043a068c9ead09f114134fe0d18e06b03cdcf1fa0ff80351",
+     "partition": "8482abb07147d225d9762e193b01ee350b6d92584c23d22de58e9c30b5cb31f8",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -19813,8 +19823,8 @@
   "Ignibra": {
    "dir": "ignibra",
    "first": "2026-02-19",
-   "last": "2026-12-06",
-   "files": 286,
+   "last": "2026-12-08",
+   "files": 288,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -19894,9 +19904,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "a008500106966b3683f2d95bc05f2c0a646d7566a486bf492cd2fcdc547fd308",
-     "partition": "dbeb35d18b4b3b6c261057fc3460ad4961e81a03bdad90a2acce063af6fd6e18",
-     "days": 6,
+     "source": "9cbe357d1292cfd71f220ca8ca770b924ca5251e7c8a1e574dcce172580f461e",
+     "partition": "8d19ae69cfe7ff49f8b0b0fba53b7afb478c07dcf12aff3b20e00eb32d8c447f",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -20357,8 +20367,8 @@
   "Inabra": {
    "dir": "inabra",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -20731,9 +20741,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "247795eaeb09013b5044bfc0e4af8e4b6a2f941524fbf132994bd8aeb13d7278",
-     "partition": "b4bda1a537ada54cb80fb34557a3ebeb5884aa4901b5438cd3b2419b06e0dc76",
-     "days": 6,
+     "source": "32981234c41db73d2f9f8bd73d542eeb5ee6dc7629ab01227f47891a1446778d",
+     "partition": "2f1de986fb4a87874f896d13471e47df3e1d13f9e3a8cea13e6edf4051ce7dc0",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -20743,8 +20753,8 @@
   "Issobra": {
    "dir": "issobra",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -21117,9 +21127,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "9e37890782920f42ee61aa37c8d224e83927dd113e87598645fae4128db707f1",
-     "partition": "c6704d4e2b4762d50bcd883f2f06cb2609f7d23f5e5a5a8a999f14bd7925fc5c",
-     "days": 6,
+     "source": "39652f34aedd188aa84abd5c05a9ed8d1902034cfc7c55ad9babab7cb4d63918",
+     "partition": "e9f42220db23e2c4a408f148b35ce56b58d9f36be5b3a438f9e1af1d77073e35",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -21355,8 +21365,8 @@
   "Jadebra": {
    "dir": "jadebra",
    "first": "2023-08-29",
-   "last": "2026-12-06",
-   "files": 1187,
+   "last": "2026-12-08",
+   "files": 1189,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -21640,9 +21650,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "30ba02e5bc269e8253e65880e3d7035804c68566fc39304c99033f5282b58627",
-     "partition": "44a12e644e51355a3067318a300fbb26451daa64a464545d5572b999ab608b8e",
-     "days": 6,
+     "source": "49f083ad0a7de13025dc5b950faba99ee22d5661149f43d2bcd848031cc29e39",
+     "partition": "f66272ff65b48e94e6c97fc2dc1bd22b557bc20efdca4dfa650081ccc1f04111",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -21849,8 +21859,8 @@
   "Jambra": {
    "dir": "jambra",
    "first": "2026-10-27",
-   "last": "2026-12-06",
-   "files": 40,
+   "last": "2026-12-08",
+   "files": 42,
    "missing": [],
    "recovered": [
     {
@@ -21872,9 +21882,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "eebc8f5c6952e24d641730021c03078e7451027c43e02a78b3cacd760bb17654",
-     "partition": "cdaba404b0ac187c43f395f0a929765fccd942a1eb175c1a05b70b3ab68831d1",
-     "days": 6,
+     "source": "5497cc8d993e27c4cf9d27edfe996aa43fe318567ff197ed00daa8904d0963bc",
+     "partition": "0e05e33df3089c631fed6b25068d6018583eb5d001f90632993d6bca0c2e2a4f",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -21884,8 +21894,8 @@
   "Jinxibra": {
    "dir": "jinxibra",
    "first": "2026-08-27",
-   "last": "2026-12-06",
-   "files": 97,
+   "last": "2026-12-08",
+   "files": 99,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -21929,9 +21939,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "2e021a742f68a9fb23635985526c1e19486b4cdf6b5502f1c7357efe6b572d00",
-     "partition": "deb23d2702e102071d0a6372307f5124bb62ff55d966fc4fd7e652bb739bf576",
-     "days": 6,
+     "source": "8a4003b18832727a6fcd4e5481a74f141a5b444f51ec4d5d1b10c459ae3026e0",
+     "partition": "152ed8235f8f5a3a1303a67062c97deece995254903fb90e1b0a79f869e9587f",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -21941,8 +21951,8 @@
   "Junera": {
    "dir": "junera",
    "first": "2026-05-21",
-   "last": "2026-12-06",
-   "files": 195,
+   "last": "2026-12-08",
+   "files": 197,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -22004,9 +22014,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "2715c26b9da4ebc4cbe6993605d6ffa3d496fd66d1c175675813b420bef62e9b",
-     "partition": "3d294ec6ec817839fa89565d9a50b93d5f933f3a2dda2d810290bc9401c520e5",
-     "days": 6,
+     "source": "1fc6d3dddda7da88d342c10706777196531ab6e7ceb68c17d995c42a48c8da43",
+     "partition": "963022891c744b1598f92a2e766856bd828493b6eab47c0ae24eb5ef99237017",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -22016,8 +22026,8 @@
   "Kalanta": {
    "dir": "kalanta",
    "first": "2025-11-07",
-   "last": "2026-12-06",
-   "files": 389,
+   "last": "2026-12-08",
+   "files": 391,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -22121,9 +22131,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "3eee43c8c770138ceb0b66ea559cfe0674a90396853d8fa5895ad37882754e5f",
-     "partition": "1b8817ecd4e0688e76a0c6bfa5fac86e43a601d5484ba3837c7e8de4c57ff036",
-     "days": 6,
+     "source": "2cd12669bbeb8bdbc860fb23142c810e1350dbc23415f1d35767a9adeba0c6fc",
+     "partition": "acdfdf0656d05780f21722f2173dbf25c504fe7f9bb2603e83e36c204a6a246c",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -22133,8 +22143,8 @@
   "Kalibra": {
    "dir": "kalibra",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -22507,9 +22517,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "db1bb4dc17c2007a404042b4fece666442287352b340815e7950bc5e1ce7addd",
-     "partition": "3e377d66eddd3ab8b0fb70f23720f630feec660df803273294ae4867d61944f1",
-     "days": 6,
+     "source": "115c3d382d72606f39f38e0f22ab3a16bc3f7a44cbb01ea59606dc4596bbddfc",
+     "partition": "fb51c9b136219ca7d389df1473d98ad3d6d3bb45e2771b14794781958d6de6b9",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -22644,8 +22654,8 @@
   "Kanda": {
    "dir": "kanda",
    "first": "2026-02-19",
-   "last": "2026-12-06",
-   "files": 286,
+   "last": "2026-12-08",
+   "files": 288,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -22725,9 +22735,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "23775d2efa9a382264a2038da3feedd2128f14e72f169c86100be50cd188b0dd",
-     "partition": "258e5bfd8ccc509362915603b243b4037ed12c46d7a13a47e3d249ecbdd6fca9",
-     "days": 6,
+     "source": "967e93e3e3d9ac7c4802d03797960199d766fc8303e37eb4b7246daf86bb6ca6",
+     "partition": "461b26a51d52579a8161e683810e1a40fc6c704a8ff339f8ce6fbb4b31de419f",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -22939,8 +22949,8 @@
   "Karmeya": {
    "dir": "karmeya",
    "first": "2024-09-10",
-   "last": "2026-12-06",
-   "files": 812,
+   "last": "2026-12-08",
+   "files": 814,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -23128,9 +23138,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "3b4d2f0cca2555381db2f8f671c6517ef7b617bd97d67202b0ba123e1c3b01ed",
-     "partition": "5d08cca032a5a5d225ab29340c93e039f028814fab51f11b235837dfb83f868a",
-     "days": 6,
+     "source": "b010a2b16ac5c58951204fbe38d765d452415a6f1a7efcb319c692eb71d43a67",
+     "partition": "aa2e0bbd229f9584b14f2859521b20aef58c5de728757380698055d0d7ee923e",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -23465,8 +23475,8 @@
   "Lobera": {
    "dir": "lobera",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -23839,9 +23849,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "955082bfd38c91b0bb1c1fcff40d35093a392c783437d608b05620dd26b1c711",
-     "partition": "fd2eb2aae934152baad0610790a5a793b78d08e8bdc8c49a81c5b81ae51b456f",
-     "days": 6,
+     "source": "042965c00208978da587ae10bdc7d001d8410b8893f66f39150445465ffcff9d",
+     "partition": "e3fc10bfe84c345f71c8d720c1773be8562e8e170bddd71206f7e30da5065742",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -23851,8 +23861,8 @@
   "Luminera": {
    "dir": "luminera",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -24225,9 +24235,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "795179d7c0d378f848d5a57aa4dd0c8083178b0f9a0b242ec8cacec83aed6862",
-     "partition": "623f187fb603ba697d28d31aa7b34aaa4e906ab20d9e79922ce6decedb1a4e3a",
-     "days": 6,
+     "source": "ddff3a9f5396a924512ccb1e5aca0096e95bc7d92d288e8ea6aa8e89c34b598f",
+     "partition": "eede82c21918f8d044aae7e65c89d8d79543717f4dd5add00c5fc33449210dd9",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -24237,8 +24247,8 @@
   "Lutabra": {
    "dir": "lutabra",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -24611,9 +24621,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "621cacdd5ff7cb875a4d41995e65f9b64d2b33b6d85fd693b4271cc6400aacbb",
-     "partition": "d975a571552c319763bc8a9f915f071fd7dd60f9ff9c822d45d516984b26c07f",
-     "days": 6,
+     "source": "ed977e4df274a88f05f462a327795c19bc4d4baf5ea820d2ca14e176a394fda7",
+     "partition": "710445a763abd309992e5c741533de85a4d4ce5d69452328690ac3e18b22774d",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -24748,8 +24758,8 @@
   "Maligna": {
    "dir": "maligna",
    "first": "2026-05-21",
-   "last": "2026-12-06",
-   "files": 195,
+   "last": "2026-12-08",
+   "files": 197,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -24811,9 +24821,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "0dbe5542fdaa5492aedff8c7a37c9eef5e6d0fa65fe9adb1c62c9214c496ff2d",
-     "partition": "b8152e20e35482f0d874d21095ae7df794b85635a1046a7ad70302e3425a14b6",
-     "days": 6,
+     "source": "37ac6c2625a4a34172f575e248303b582a4ac2d10950a84ee074908d6fad5cc4",
+     "partition": "4088526a801bd353bb9fd75c9e8e1d4b294793f23132b5e69447a8939e06b7b3",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -25135,8 +25145,8 @@
   "Menera": {
    "dir": "menera",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -25509,9 +25519,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "cd7cdd6615c2c180b427fe8bd250fef7a26237811119f4a433fb7e8132d47f84",
-     "partition": "55dcf4b02f5b6d7488468507d9c5a76a6df8fe08e534a6a56c26aed9d069a45d",
-     "days": 6,
+     "source": "47b807302207e40aecfa5f97b25458dc01b5d4b7a293c0692d5cbbc697589ff5",
+     "partition": "c80338c17e4827a9769a8640c4f3678e1b0c86f992c092742c441fa52ea5b1a7",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -25521,8 +25531,8 @@
   "Monstera": {
    "dir": "monstera",
    "first": "2025-11-07",
-   "last": "2026-12-06",
-   "files": 389,
+   "last": "2026-12-08",
+   "files": 391,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -25626,9 +25636,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "4078d21dbd9b689bbd15054b9fc46f7d9079b9f5f8d776430400dbd4991732b8",
-     "partition": "5012fa2ff7959c84bb8b84661dc77d25c34257d6dcdca90e3e2e05c5aff27f46",
-     "days": 6,
+     "source": "8c0be9042edad7fb2f2bcc677b6d6aa803da35ee06961f3eeed98845ec64e894",
+     "partition": "13990b569c9d1e2e7d10036a3857b616f944cdd34840659fd75aa2db25648045",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -25638,8 +25648,8 @@
   "Monza": {
    "dir": "monza",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -26012,9 +26022,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "ad6776301cd2f20780742c17f6376db0f3a85f763756b92b0cc269e642ca1b3a",
-     "partition": "9ad501019e9e93999417b51c6b5d6536a575d88e1a9445b8246edd422c014bf9",
-     "days": 6,
+     "source": "8223c005f212a1f397d7fab11a423cc5584196aafec91d6dc86e9c454e40f1ae",
+     "partition": "354aa031d67a77157bcfa248104206400b28bb38f81d24f603aa59f601269c23",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -26024,8 +26034,8 @@
   "Mortabra": {
    "dir": "mortabra",
    "first": "2026-10-27",
-   "last": "2026-12-06",
-   "files": 40,
+   "last": "2026-12-08",
+   "files": 42,
    "missing": [],
    "recovered": [
     {
@@ -26047,9 +26057,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "dfcff5d040ca36af5a85b27c5783bfd726e50e5d821ff4051f3b2c74722499d3",
-     "partition": "ffd71d7af92c2e2f7e8260b189f7d9d55c8384b58b68c5fada8f408755dad70f",
-     "days": 6,
+     "source": "e2a85e3ccdb1912403d07473f00c86e3c47207cad9e0ae091f7833fe1945a9e7",
+     "partition": "d4cfeb5750da02a6fee2dc95f5f5494fc93a08bd768b007df5aade07f1175483",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -26367,8 +26377,8 @@
   "Mystera": {
    "dir": "mystera",
    "first": "2025-08-28",
-   "last": "2026-12-06",
-   "files": 460,
+   "last": "2026-12-08",
+   "files": 462,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -26490,9 +26500,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "4565cc9bd367f82c41512e369c0e2499f9830d610eb0dc3750947edcba531a41",
-     "partition": "5ee0a07f6c31de312051f8dfd67a97a979ccb7f22f1abc29fa3b8a0c0c37c3dd",
-     "days": 6,
+     "source": "b50349343527a082b9473494a36bb851990bb77863d1a181f0f2e4fbc08e7a80",
+     "partition": "fd25631d2bdf72e99f1d4c626dced7f87bd0dec7c8c8243e39a7031dda4dd8c1",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -26704,8 +26714,8 @@
   "Nebulera": {
    "dir": "nebulera",
    "first": "2026-10-29",
-   "last": "2026-12-06",
-   "files": 38,
+   "last": "2026-12-08",
+   "files": 40,
    "missing": [],
    "recovered": [
     {
@@ -26727,9 +26737,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "44baa72ad83aeb08c878f35b615597d4635ce304260628d60ac816f557e4dd29",
-     "partition": "cae116598a137886c9647b4e9245fbd4462eda82b3a6f20ebe7226ebbdaf7681",
-     "days": 6,
+     "source": "79adc608062b7cb448f124e72ea486c04fab52efb32fe06cfa142e423792c5d5",
+     "partition": "91af6678b8b558727fc010af9981933dadaed92d693e8e820c1a8296412c02af",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -26739,8 +26749,8 @@
   "Nefera": {
    "dir": "nefera",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -27113,9 +27123,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "665c1e9010d0ded1df02928b629bc86f87d89a39d967353c175a1a0e65f1f4d6",
-     "partition": "c1e4bd634be1a4353a1103d794ae5830b498502ddabd2259d45049930af66ee1",
-     "days": 6,
+     "source": "f6cf752cf623d73b9d4d7608b2fa56c7461925b5db5f50b6d3fe214345abaf92",
+     "partition": "6323a13697d91b1386f6301be4f3e07228dde6600f4969fb45e69fa6dbe69331",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -27125,8 +27135,8 @@
   "Nevia": {
    "dir": "nevia",
    "first": "2023-08-29",
-   "last": "2026-12-06",
-   "files": 1187,
+   "last": "2026-12-08",
+   "files": 1189,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -27410,9 +27420,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "b1af45ed2d574dabf6bf376f29a5ae3294035033f4ca79a217fd5408d49543b1",
-     "partition": "53d682c6c074622d97e3a212e7b76e3ee1ff58cd9bd9df14f7751c6ed611816e",
-     "days": 6,
+     "source": "48aab2a544bda4a28403600979d7519956baf7813b7b79a0d7b1975d22e63b97",
+     "partition": "458a936db09f746a2abc9f984db3fa247e1ad3f5bca007fdb2a2f8fa9c0ee173",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -27422,8 +27432,8 @@
   "Nociva": {
    "dir": "nociva",
    "first": "2026-10-27",
-   "last": "2026-12-06",
-   "files": 40,
+   "last": "2026-12-08",
+   "files": 42,
    "missing": [],
    "recovered": [
     {
@@ -27445,9 +27455,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "664516c94e8c1b435551581cf07cffdfd01350d27028158734f10119e2a5f02e",
-     "partition": "5670cf0b20688d2287c3402318ddff81d71aeaea15dfef4cfe4f335046b7d79f",
-     "days": 6,
+     "source": "3ab60d2e94beb44fb641620e5454c46d1446ea435932df73cb74eec08d6d2645",
+     "partition": "d371bffb607a6e5238fbbc905cd096c66a7bf9b4f962f16ee59dc5112ba02f07",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -27903,8 +27913,8 @@
   "Oceanis": {
    "dir": "oceanis",
    "first": "2024-04-11",
-   "last": "2026-12-06",
-   "files": 963,
+   "last": "2026-12-08",
+   "files": 965,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -28128,9 +28138,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "093172679a3e0e55b7d07143d679b57d7503914414f2906c383d82330ddb9dd2",
-     "partition": "19f67f9538dcadee42709bcdb5668160ace3e8afd1f9d5daca30ac57c78af14f",
-     "days": 6,
+     "source": "07d27b731579394c725cc4e5963099dbf21d35e7952baf127b8b291a035c2157",
+     "partition": "9eb7005e331a1eeb39161885da915f000e8a09ad8cf6782acce5527a139f7360",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -28352,8 +28362,8 @@
   "Ombra": {
    "dir": "ombra",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -28726,9 +28736,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "375ef91ea8f60a543ff75b4e861a56538f771d501bed963f603fe1cfeac6674f",
-     "partition": "5281a44787dbfe80a84ff1fc1924caf5affdd1317382e3f8afbfc76d274645fd",
-     "days": 6,
+     "source": "271b4f3c35db5793703f7f353e1eaf90b94040250e6221b729202e3fb3d22595",
+     "partition": "88ecd45fdfe0c2dda9fae4127d5c03241b3dad1fbe2befe510c4b308cb62c6b5",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -28844,8 +28854,8 @@
   "Opulera": {
    "dir": "opulera",
    "first": "2026-02-19",
-   "last": "2026-12-06",
-   "files": 286,
+   "last": "2026-12-08",
+   "files": 288,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -28925,9 +28935,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "2ac418298ee01b672c2bd23dd6a61b369596f0776c9ea06a8163c3efd145920e",
-     "partition": "3c6a7fc2b40152fea6dfc794919b9cb2e76d3caa6e39c8b729302f9c1e2fab63",
-     "days": 6,
+     "source": "cd50eee22d0c71d47d797fafed5b8743628f648113c4eaf918fa0de8ea39605d",
+     "partition": "5f694b76eed9160408dda28642abb73a9753ef54f7e0f5fcc07b12c86ae8adc0",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -28937,8 +28947,8 @@
   "Ourobra": {
    "dir": "ourobra",
    "first": "2024-09-10",
-   "last": "2026-12-06",
-   "files": 812,
+   "last": "2026-12-08",
+   "files": 814,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -29126,9 +29136,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "8d603a928707625b77b84937b960ba15cddbf51978a326d385e25d9a9adeb144",
-     "partition": "04378662fa57b0f5d36600e67773d6b18f37f2a64faacdb31f3a43cb9fa04555",
-     "days": 6,
+     "source": "6f4696fa88123edb877a5ff831e34f5a48306a3b485bf5188cc9eae37cc1801c",
+     "partition": "1f8b38637a43e666d1a6d388d7389c8142d9f3d8568c2732dcbe92bbdd441fc9",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -29340,8 +29350,8 @@
   "Pacera": {
    "dir": "pacera",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -29714,9 +29724,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "07df05d2e0b5aa270b731bf6a9222681a188aa7625003f243af03a4c14f95cc7",
-     "partition": "4da6420ae1e614003826e3419eb45d85727ae73e895d5a0c57f8f7649e096773",
-     "days": 6,
+     "source": "970bfebc9ebdda6ca5502d3dfc4b0ce31535638fb93e2eae9db1195f9e500721",
+     "partition": "904778e30329ab9f770ae0ec52d309f1e63cfa105899d6b122a6cc0c56de767c",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -29726,8 +29736,8 @@
   "Peloria": {
    "dir": "peloria",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -30100,9 +30110,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "6fa6abd3266b6ab74762cb30d26507de860cdee048abe93d7950a6971e74d1de",
-     "partition": "df0a70a16860ae8cc453060889ff34e3089198ce29bf58079fb09b368197e670",
-     "days": 6,
+     "source": "b1ecbf0a08d82eac05076a80a1a81219125b9885dc480418e78832c5e74448a5",
+     "partition": "2ec5abc98ed33f6c37a64c5f458aa0312fb589d39a954c238c461288fddcd4c4",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -30112,8 +30122,8 @@
   "Penumbra": {
    "dir": "penumbra",
    "first": "2025-08-28",
-   "last": "2026-12-06",
-   "files": 460,
+   "last": "2026-12-08",
+   "files": 462,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -30235,9 +30245,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "4c5d761da44e486cdc1df8084ed9dd6b6b1ecf8ffe1f35e25bebe54d53c591ba",
-     "partition": "a50e0828437066b07410f55ec0f05a9db41b73d379c99f989c3d881b3637c902",
-     "days": 6,
+     "source": "fab74dd9dbb4749b091845da0d49f77af1a99545a23bec8bc6da8dfe50de6714",
+     "partition": "baf628a8b572724c60ef17f2a3a601b486353ecdc54e538bed8172f71c611061",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -30247,8 +30257,8 @@
   "Premia": {
    "dir": "premia",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -30621,9 +30631,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "438b31df8fca9b74d400902489494fa57d0514aed8a6c441f4330bdbea331b65",
-     "partition": "650a599b228294ccdabf0f3c11a2bf77e436952caf9375b058cf175c64032b43",
-     "days": 6,
+     "source": "54fc7aa7c283cf270736287fce6439ecae71aed1f6d75979900338be51717a6d",
+     "partition": "1c0f03a910ea21ae9a456b2bbc3978aba39ed506a8f4d7a3d24d0f020594504f",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -30859,8 +30869,8 @@
   "Quelibra": {
    "dir": "quelibra",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -31233,9 +31243,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "4ab13356c9e062ce651a72a706ee6ed091d263688e4c8af22a7d156e01896459",
-     "partition": "96cc942db4da20c995ba27b90fb43407f73857b261630cd6fbb898ca61c71920",
-     "days": 6,
+     "source": "2372ee99d1d88eb05a278bbbc95d42f778a1c944406a6e63ec19a685a4507d0f",
+     "partition": "0cc98390b7d796de6618be73db052ac3373082c05c449c2680777d1e607b6577",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -31245,8 +31255,8 @@
   "Quidera": {
    "dir": "quidera",
    "first": "2024-09-10",
-   "last": "2026-12-06",
-   "files": 812,
+   "last": "2026-12-08",
+   "files": 814,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -31434,9 +31444,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "a0d0895930ed851b0f9d4628954331c79b65cd61a9c14244503d93aca20ad811",
-     "partition": "ed8f02660af0da6dd0a97ac1ea3b543316c404019e71003653e41e33559693ff",
-     "days": 6,
+     "source": "ceed4451a0837f53058ad274d2099a43ca7326ffaf649e7f13f6dc336f4b903a",
+     "partition": "cdd23a34c2df8d50a78b11f644143621a16362223560ea71cdf390a378277747",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -31446,8 +31456,8 @@
   "Quintera": {
    "dir": "quintera",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -31820,9 +31830,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "c5d8329c0affee088f8f1069ac5266bbf997c233e2392786e60ebec5b87d36e2",
-     "partition": "1221f54022560016eec3d3e952885e70e123d25e89943b863f274ce6e54d697f",
-     "days": 6,
+     "source": "770d7a78353e2253da02289ebb1a1c2d454075c936a7094d42dc41ed1717f1f5",
+     "partition": "98642d649f3197c2c73f3e9808484e2686528ed74c1a13fa2c60454d3f591a17",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -31832,8 +31842,8 @@
   "Quirina": {
    "dir": "quirina",
    "first": "2026-10-29",
-   "last": "2026-12-06",
-   "files": 38,
+   "last": "2026-12-08",
+   "files": 40,
    "missing": [],
    "recovered": [
     {
@@ -31855,9 +31865,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "8bf4c83ed2a3b1589ae11914e6b13f268ad3754bbd07e05ed81bbf1b7acd82ed",
-     "partition": "202a4f577223d87e0906ed002c97e4bc41c9e9319bd0e424a336a6c351702175",
-     "days": 6,
+     "source": "1a3407487ccf93f0d749ed17bd471616ef707582772c0f2c4731fc19cfd4be85",
+     "partition": "e35227ce5cee1aff239fe9044679872064725a827165951830afe54b7eca1e67",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -31867,8 +31877,8 @@
   "Rasteibra": {
    "dir": "rasteibra",
    "first": "2023-08-29",
-   "last": "2026-12-06",
-   "files": 1187,
+   "last": "2026-12-08",
+   "files": 1189,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -32152,9 +32162,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "03047a95947c57ed6a65c8fdbe6cea0b3f275dff35f9407ebf4d56e55ba19033",
-     "partition": "f00292458194b7013ac082d1805e4d68599b242044e4893243aa75d7f6d449d8",
-     "days": 6,
+     "source": "78669d17476c20c465f8e92439d13ffbe56094f2a30c0c27f8e2b0a561b9fd64",
+     "partition": "250c7bff4a1bac9f36823222c8dd23e322a5d5b1dfd6e6b3f12cbd19e5733934",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -32164,8 +32174,8 @@
   "Refugia": {
    "dir": "refugia",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -32538,9 +32548,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "6289d8cd549fa479ef5d04e409b15e732c659b1630cdae6273ce100da2db19ce",
-     "partition": "d60b589fbf1f1cc23b4dc14007e4ab9b0b5a6ef2552122575e1b141adcf755bd",
-     "days": 6,
+     "source": "1dcdef15d2fc42fd1fea48e466b21f436be4f51201335c91e271d0e7189c43aa",
+     "partition": "ec90ca5474e6915066a876a946d2cce3fb1a43313083d21db5dc7309fa060556",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -32656,8 +32666,8 @@
   "Retalia": {
    "dir": "retalia",
    "first": "2023-08-29",
-   "last": "2026-12-06",
-   "files": 1187,
+   "last": "2026-12-08",
+   "files": 1189,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -32941,9 +32951,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "f58170862a350795630538f94d0f016b27b6fd8d52ef0ec1bc0aa2287263a105",
-     "partition": "a2b2fee45b3143b919507e77a92f90c98bac95d11b756fb2dd858d645707aa8c",
-     "days": 6,
+     "source": "1526df749a289b1f21fea5592cb5de769bd4a1ecebf4168dcc6cff204bd57b93",
+     "partition": "726abcd422dfdb7f56ff1d9a905f19f36d539f53a459f1ccfd2a4f8b8dae9183",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -33256,8 +33266,8 @@
   "Secura": {
    "dir": "secura",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -33630,9 +33640,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "21829030cd78edc461cab0fca5876febc0e24141c006e9b8aac9569928fb7983",
-     "partition": "a15ca2055dde641f72994942d38e2b16a1519b75b8442595c496b2de55a23841",
-     "days": 6,
+     "source": "0a97cedfe221f332184d5f6db5903a9eee5706704ffe9f0e222acb91f004e9f2",
+     "partition": "0dc189defaa89d7a58f97c813cb20a0db42690feb960a69de75f7f7f688d0332",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -33642,8 +33652,8 @@
   "Serdebra": {
    "dir": "serdebra",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -34016,9 +34026,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "a21565a4ced2fe7e1c87011d632f3185c0d89ace088cc3563f0860c050886faf",
-     "partition": "0d3942ae65f0c15a3afe087050e6c9fe51098ef29e77e707e09a4d627eba9e1c",
-     "days": 6,
+     "source": "8d2b56af46c5d55608d2cfbf35e9ff39444e753e81d98a79b7804f8a7dcb3f69",
+     "partition": "0696f31e16943543d4c025ce1ef465a1858f1459371ecc39b52f1b957d19e0d7",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -34028,8 +34038,8 @@
   "Sinistra": {
    "dir": "sinistra",
    "first": "2026-08-27",
-   "last": "2026-12-06",
-   "files": 97,
+   "last": "2026-12-08",
+   "files": 99,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -34073,9 +34083,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "85246a5008d0e436f21139cd8fcb865aa31571a38c2327249b803c7ee235f2d1",
-     "partition": "db2ad2fbba8e0c87031c0068b3940ed8fc3d54dd9e548016e626f6baed664ba9",
-     "days": 6,
+     "source": "1b4a25a9c74fe665cdfc00510569a443470b1eefbc3ad11f377b2e76d2b67e32",
+     "partition": "541219aad9b62482dd273451dc746b3cd07b7e55cc4eb208c5d228037012f2a9",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -34085,8 +34095,8 @@
   "Solidera": {
    "dir": "solidera",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -34459,9 +34469,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "96d9b1782e32f22ef74c4df4cd92fc155421f9f5282c8f56054cf1c91585664b",
-     "partition": "5472a6bf2212ecf0fcd5c2cb20ad63c79ede66ea3b04cda7ae324d163796b50b",
-     "days": 6,
+     "source": "d415b93e5c4948b0ee2b3e84ad37d0e91cbaae139c146f37a0155f93898f60ad",
+     "partition": "063a34dec1b50f598d4d9cce194d15b3c47f6a5f69be533ec2288abd5cef5864",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -34685,8 +34695,8 @@
   "Stralis": {
    "dir": "stralis",
    "first": "2024-04-11",
-   "last": "2026-12-06",
-   "files": 963,
+   "last": "2026-12-08",
+   "files": 965,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -34910,9 +34920,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "3a250a1b842c0254ab00b1e518618cea8fd00a19349568b2bd49f27fec5a5e4e",
-     "partition": "4704a15ebba3719663fa93808b409018f452b62e739ffc56418a674b3bb4325c",
-     "days": 6,
+     "source": "375a91fb0cf52d4ef0b9879980688eb7c4a2e4e922469df6bbf167184db0a866",
+     "partition": "b647ebc09a3e0d48d453ce2e5bad83d2469ab83de80ddde9e25aa617d6f2bf3f",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -35230,8 +35240,8 @@
   "Talera": {
    "dir": "talera",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -35604,9 +35614,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "5ac84c248f04b82e79eb5fde69c3e7c6358cfc9438cb148cdf6e3f0009718401",
-     "partition": "d50390550b3b088c3f7d6f5e6ffb92c042aedcceb1e983f8f48d761c523309f5",
-     "days": 6,
+     "source": "465d0c6a53cec773ab5253f15665e77d2925130b74249e58edd37fcbeb26f0de",
+     "partition": "c4f587f1925600dc8f5dc7d85e32fd50062c9255c5faabff27d76b6d1ef814c9",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -35835,8 +35845,8 @@
   "Tempestera": {
    "dir": "tempestera",
    "first": "2025-11-07",
-   "last": "2026-12-06",
-   "files": 389,
+   "last": "2026-12-08",
+   "files": 391,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -35940,9 +35950,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "865a5ca0d24302424b83ad1c2365d2b998ec2f97f33244021d597b792a491325",
-     "partition": "ffd8647b276fb04ac607390426e63107e90b5d1fba70b2e0ca1178cf2e0348cf",
-     "days": 6,
+     "source": "d29fea9daca733fca5466317fd0da00b37eb1740e49f1262464251311b23ff71",
+     "partition": "c5d234477e78e043a1863c9818b18b3da319d3cca106978423643e10e5bb1e81",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -35952,8 +35962,8 @@
   "Terribra": {
    "dir": "terribra",
    "first": "2025-11-07",
-   "last": "2026-12-06",
-   "files": 389,
+   "last": "2026-12-08",
+   "files": 391,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -36057,9 +36067,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "112947dd11d502a2be1cea5435d05cc2ccef5ac690b3366d90b8b06b44c1c20f",
-     "partition": "59f6a00540f2206f37dc0082058a139c1d1ed12352dce1f5a79bd299e2d9e192",
-     "days": 6,
+     "source": "1f0606b1ac23c9f18deca75fc9c7ff6d9c7ab86eb4c946af19e083ec25c2b445",
+     "partition": "df79759b09eb0df9f3506682b4d88d0b1ec0c477addfabe93a6962a50badbeb1",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -36069,8 +36079,8 @@
   "Thyria": {
    "dir": "thyria",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -36443,9 +36453,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "ad3fd654905a56feee20bf7d839dc9df1d12efe6072f08a2fd41e70d8fc09f4a",
-     "partition": "953f24275f380e35ca6d685dde97e64c4f13a5b4c47f83cb952d52852c623ce4",
-     "days": 6,
+     "source": "f58e0f1573e9fa2127e93216696f076c27d30206bf275e34ef59a8ecb0bcd6ea",
+     "partition": "b0fabe0934b1b76b3889f693edb3723b3574c27e23cdc734b2f7fd8364fed9db",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -36455,8 +36465,8 @@
   "Tornabra": {
    "dir": "tornabra",
    "first": "2023-08-24",
-   "last": "2026-12-06",
-   "files": 1192,
+   "last": "2026-12-08",
+   "files": 1194,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -36740,9 +36750,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "4eb99db657bac540a1321286bc634672aabe2e27ca6937eb65225dd618542a6e",
-     "partition": "110aca2a757bc40cff3aaa2b756344290f1958183a33e4e0ddaca6f3c8a4d9e8",
-     "days": 6,
+     "source": "c14af775caf73587200aa505bf687b4c8b5726c165def73e8d58fe5f324150af",
+     "partition": "6a6f3e6682e7e790182d780185c3cfce1bbe6cda314a7112b28b822e39e01726",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -37007,8 +37017,8 @@
   "Ulmyra": {
    "dir": "ulmyra",
    "first": "2026-10-27",
-   "last": "2026-12-06",
-   "files": 40,
+   "last": "2026-12-08",
+   "files": 42,
    "missing": [],
    "recovered": [
     {
@@ -37030,9 +37040,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "2269aebfcdb76dc2a45c1f1346a7c91ec17b9143a7d1ac4e5cd9f372e1b1e873",
-     "partition": "fc7d3cbffd80d1fdef2935a0491c0bc771b679dd5949296447ace9f3ed067137",
-     "days": 6,
+     "source": "a5c50ec4459f028a72388d2832c60fa2b009bdc1ad75579dbb69064833163cd8",
+     "partition": "eb30e5958f1ef8b3d650280f5a2cbfff6df58e336d5104379e6902bee489f007",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -37042,8 +37052,8 @@
   "Unebra": {
    "dir": "unebra",
    "first": "2024-05-16",
-   "last": "2026-12-06",
-   "files": 928,
+   "last": "2026-12-08",
+   "files": 930,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -37261,9 +37271,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "b939e8d60f80de59ccc2fd27f02e17d9779e2f723afba35326847453d59bb122",
-     "partition": "85d6b36291bfd7d6eb0f0ab686686556201fe284ca0275c2ab5e2b62978f10a8",
-     "days": 6,
+     "source": "93534027e4326077e1a2b4f17768527ee5b5e3339e3f6c7540c10867fe207687",
+     "partition": "4bc34dccca23a4b94f420051381ef44a208b374c2032eab242243242972fd899",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -37273,8 +37283,8 @@
   "Ustebra": {
    "dir": "ustebra",
    "first": "2023-08-29",
-   "last": "2026-12-06",
-   "files": 1187,
+   "last": "2026-12-08",
+   "files": 1189,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -37558,9 +37568,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "d6f3589f5c00fffaaf26285a53a4756fc5342de5996240b28d88d5480a824360",
-     "partition": "1041932e8ed195b5579ea3770169dad493fbfa401868d992e252b6e12f4eaf7e",
-     "days": 6,
+     "source": "88e4d56036c261b50940e9e8cce4d97da8fc1eb48b5ebde10a186222c5c6aa35",
+     "partition": "cce1e1638886ee04644da33719995610a78ff8ce3d2c5184e8133a79721ac56c",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -37903,8 +37913,8 @@
   "Venebra": {
    "dir": "venebra",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -38277,9 +38287,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "d6d47856bcbac2acabf9d6502620ce1ee694e44286599330c091f4e8bb262513",
-     "partition": "a62f8922e65eebbb5fc6df7a8cac2f7fa868afe2f59053fd035e0626eef83aa6",
-     "days": 6,
+     "source": "edc98224e21bec24dcca2d19d338a8f6c20bfce4a9ba8111a0baa2a2c8f78e4b",
+     "partition": "0167f0c5b41a939b5416a623b2000c0eb6d4ebb7f13f941ce6a717d38aac3a39",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -38395,8 +38405,8 @@
   "Victoris": {
    "dir": "victoris",
    "first": "2024-04-11",
-   "last": "2026-12-06",
-   "files": 963,
+   "last": "2026-12-08",
+   "files": 965,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -38620,9 +38630,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "2c037154e4a192bc781f1c0ec3e6e638e1b284bd1dab940a66dbcf93b40250d5",
-     "partition": "06007437daba51c04788fa13c715a6e9a867a96ae5d301255b68021270ff2535",
-     "days": 6,
+     "source": "c1f40efa719ecd6e6df4773ee516b957cedd8c219167802b740d08053432fd7e",
+     "partition": "dc97fbedb7e0d6df0d8636758479128ec506f645f9f22224c4c8f0335e4ac036",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -38988,8 +38998,8 @@
   "Vunira": {
    "dir": "vunira",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -39362,9 +39372,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "743106e2034f8634ef5d9c986531e7df90c8f811591f5db69e2f6669cdfc9c6c",
-     "partition": "baa81a6558de839df90978102a1eb44e64ddb1475f9ba1d0cc16143dd8e375dd",
-     "days": 6,
+     "source": "387f772795abb9d0ed6750f47eac54b84e05c55db38e5318663bae093ce1dfe7",
+     "partition": "b4161a6b2b1e3d62210bf99d61d71f942864dc7de523d0aff2e0396fb8a8c7d6",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -39559,8 +39569,8 @@
   "Westera": {
    "dir": "westera",
    "first": "2026-10-27",
-   "last": "2026-12-06",
-   "files": 40,
+   "last": "2026-12-08",
+   "files": 42,
    "missing": [],
    "recovered": [
     {
@@ -39582,9 +39592,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "04db93740c2a9cacadf499110105db80df621516070c333f1e8cda1a13265dff",
-     "partition": "cb8d5357e270266f028609c4292f35e83e8d3eb95415124a49faf018f6bacf2c",
-     "days": 6,
+     "source": "6db33ff7e54bf6c1df4b36d8d5dc70d0515f27bcbb9fde9a67039048eece54f1",
+     "partition": "d7077156aaf39d641d6b02373bff7d1351358b734ef9a58701c4b217699dd065",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -39594,8 +39604,8 @@
   "Wickera": {
    "dir": "wickera",
    "first": "2026-08-27",
-   "last": "2026-12-06",
-   "files": 97,
+   "last": "2026-12-08",
+   "files": 99,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -39639,9 +39649,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "f91a102b69ffa015ae72f4152effe879543fa1c953473b33ca878c2d0142c1ee",
-     "partition": "48d9562b01829a03350e73bb68ee57d9e1d13086efd24d6619999d70447ad96a",
-     "days": 6,
+     "source": "aa3e570735d6e5cff212e6c1b97e1d31ada175ab72f599802a23c2488e5a0b27",
+     "partition": "c3853dddcc2194e149921ed3fd710dbefde1e9feba405fd088983709edc45f0b",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -39848,8 +39858,8 @@
   "Wintera": {
    "dir": "wintera",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -40222,9 +40232,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "3b42751fb148a053a09587883e26e119000b5c64c0a843ea4aeb134d00c168ff",
-     "partition": "c77840f8626d44d07912366a49cfbe7db747fe9497b2bd63270668928f11bccc",
-     "days": 6,
+     "source": "1ec2adf5be9cfc76afc00ba7b8c2036036a89841173bf0a0affb9481edddacc2",
+     "partition": "509f1f99220de4f1f20aa012efa48c9ce1e80c405a1e239bb6860138757e9d90",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -40589,8 +40599,8 @@
   "Xyla": {
    "dir": "xyla",
    "first": "2024-09-10",
-   "last": "2026-12-06",
-   "files": 812,
+   "last": "2026-12-08",
+   "files": 814,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -40778,9 +40788,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "137c46746c4635d9047de21dfdd2eab869106382187d917afa3e89c9d38f2fae",
-     "partition": "6897bb8e1f2d5190e3d131946a1440749fddbe00666ee5842ef195f6486472a8",
-     "days": 6,
+     "source": "2c201994453844ccacf6309b68c6503b87d7441a58bbbdc933555fbe733f3299",
+     "partition": "a0ad28137cd5a0c36129b1bfb9ad310a52e536ceb6e224711e1cdc7c72355ed0",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -41010,8 +41020,8 @@
   "Yonabra": {
    "dir": "yonabra",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -41384,9 +41394,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "44ece6496b7ea19f094326f5f29c6beac3015b045246749b57bcda07d98be8ea",
-     "partition": "6676911003f6b34bf7ce1ef34aeabf56ac468bc83a4f4e1910b47b68fe65c46f",
-     "days": 6,
+     "source": "054338c17c3495872ad74dafaee529f34a9885515824ac7aff0f654b5d96b7fb",
+     "partition": "6febb661453eafc6a65fa906f81dd2b2ccfa9b9fd6c08c9d71162f10a9b2e1a6",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -41396,8 +41406,8 @@
   "Yovera": {
    "dir": "yovera",
    "first": "2023-08-29",
-   "last": "2026-12-06",
-   "files": 1187,
+   "last": "2026-12-08",
+   "files": 1189,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -41681,9 +41691,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "60676726f0e4c9945cd0e7d4790c441778a2f40d73bae540952209ffb866037e",
-     "partition": "1ce5ff1b3fbb2fa7ca1aa52054e0ed0da5a3e293787440cbd2ea21c0796d45c6",
-     "days": 6,
+     "source": "9b1b356405a1b3bb35424848a458a78f74ab408c3fb54bf5d7e17371e8f1912f",
+     "partition": "4439692ff08db328f617b5c34e2358abab160441d870c13080618e7213ac1968",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -42169,8 +42179,8 @@
   "Zuna": {
    "dir": "zuna",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -42543,9 +42553,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "71b0ec6534c7351d6c98cfff6dd285c6dba93e25dd4e380dc6f5bdbd355b8b43",
-     "partition": "eac1e7a664d5b2afc4f1a416f40fcfb7374bab32477fcc032edcacc5255e7dc8",
-     "days": 6,
+     "source": "f937a58161131a02fe9cdff618b0728e5a9e84c2644ee9f8db8f5df4127cf98e",
+     "partition": "147fa85eb3e0d474359e21b8cdf903a943975059144bd56bfbd128bb0e0c8b49",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
@@ -42555,8 +42565,8 @@
   "Zunera": {
    "dir": "zunera",
    "first": "2022-08-23",
-   "last": "2026-12-06",
-   "files": 1555,
+   "last": "2026-12-08",
+   "files": 1557,
    "missing": [
     "2026-10-23",
     "2026-10-24",
@@ -42929,9 +42939,9 @@
      "recovered": []
     },
     "2026-12": {
-     "source": "c07d4536844f9841ce290844ee2527daa6c0ee0ad0e78b8b5c47333240d6f85e",
-     "partition": "8a034e780b7099a655c012a2bc352a5ce25cf96684257be62e91998570a5f440",
-     "days": 6,
+     "source": "257a63725c609489b9dae4efed331eeeda6157abe7154c798033ece71c7f0401",
+     "partition": "23506ca8c10d1c60762f14ef06c2781c85af89b0c458c1cccb63400d2990c9f1",
+     "days": 8,
      "recovered": [
       "2026-12-02"
      ]
