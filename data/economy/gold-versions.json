@@ -1644,6 +1644,37 @@
    ],
    "indexSha256": "a52b41aba4599c5a717300eaf20f653b57646c3249046c0ae9bfe67974ae6b59",
    "code": "8627929c556ae769833a2646610e26e9f6f219b4"
+  },
+  {
+   "methodology": 1,
+   "evidence": {
+    "lootRecords": 263003,
+    "liveSamples": 2035,
+    "latestLootRevision": "2026-10-13T21:40:13Z",
+    "prices": {
+     "revId": 1203407,
+     "revTimestamp": "2026-08-24T18:15:53Z"
+    },
+    "versions": 817,
+    "creatureMap": {
+     "matched": 1401,
+     "races": 1750
+    }
+   },
+   "killstats": [
+    {
+     "id": "archive",
+     "repo": "tibiamaps/tibia-kill-stats-from-2022-08-23-to-2025-12-04",
+     "commit": "8aaa41d7f82cbb38305c7a2d8e5029e5480f74f6"
+    },
+    {
+     "id": "current",
+     "repo": "tibiamaps/tibia-kill-stats",
+     "commit": "0dd991333b5b5dfc9d3d68e8b129118d621bd72e"
+    }
+   ],
+   "indexSha256": "d2a9a2702ff99a31c8e935bf46d993284cc5175613c8fb540c7f9a60a48137bc",
+   "code": "222a75b42d5f7155acbfc8d99df7a4ebe3fa6ae4"
   }
  ]
 }
