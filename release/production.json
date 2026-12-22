@@ -3,24 +3,24 @@
  "note": "",
  "approver": "GitHub Actions token and currency sync (validated data release)",
  "artifact": {
-  "bytes": 143022211,
-  "digest": "3902d4132c6ca09c31137ee45f253df7226c63096ab0b7480d1a2b6c314e6acc",
+  "bytes": 143022976,
+  "digest": "075313f05adb2426859887ff640b746c41965e0e9ab6d9233277566d96144f69",
   "files": 1019
  },
- "commit": "878d0476581131f6e00505825641aeb61d87b8ce",
- "createdAt": "2026-12-20T22:27:13.693Z",
+ "commit": "533a68e51ad715e4f673015c30c2e8fcf7cdde02",
+ "createdAt": "2026-12-22T01:29:35.868Z",
  "kind": "data",
  "policySha256": "68d95fbce8c90529b2ad839b7a8572e131b797cf430968bb4a64d90eb2bd0de5",
  "source": {
   "base": {
-   "commit": "1b86be58487fc1eeb81cb60a75819734c1cff90a",
-   "tag": "release/0170"
+   "commit": "878d0476581131f6e00505825641aeb61d87b8ce",
+   "tag": "release/0171"
   },
-  "data": "4bbf51a417066581f0975b62bbbffc09eb9f9f59",
+  "data": "b7b9bfe31d588265b2783c59544cc1a6faa46f55",
   "policyFrom": "release/0046"
  },
- "tag": "release/0171",
- "tree": "f422cd3c6f46ecbabb57020bc9181af8e104cec3",
+ "tag": "release/0172",
+ "tree": "83e02269091dca42d2573eaba6b4b71707d39599",
  "validation": {
   "checks": [
    {
@@ -65,12 +65,12 @@
    }
   ],
   "validator": {
-   "commit": "4bbf51a417066581f0975b62bbbffc09eb9f9f59",
+   "commit": "b7b9bfe31d588265b2783c59544cc1a6faa46f55",
    "path": "tools/ci/validate_site.mjs"
   }
  },
  "record": {
-  "seq": 166,
-  "hash": "7c344e9224f1d52a169fe99b025c127534d98163a88c8b0c6db820172d33040a"
+  "seq": 167,
+  "hash": "c5d73ea6042166cccaa6f5498209f42da2871c09b568b3e2712ac956732305f0"
  }
 }
