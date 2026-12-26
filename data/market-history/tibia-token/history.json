@@ -9,7 +9,7 @@
   "pair": "TIB / USDT",
   "quote": "USD",
   "timezone": "UTC",
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-26",
   "source": "GeckoTerminal public pool OHLCV API",
   "sourceUrl": "https://www.geckoterminal.com/bsc/pools/0xd2acfaec0e3b556f285fbb9026ede7e87885e611",
   "coverageNote": "Public API history begins on 2025-10-06. Earlier candles require provider access unavailable to this dataset. No pre-coverage prices are estimated.",
@@ -3573,6 +3573,14 @@
       "low": 0.035796175111708003,
       "close": 0.0369189050156867,
       "volumeUsd": 9831.657702337694
+    },
+    {
+      "day": "2026-12-25",
+      "open": 0.0369189050156867,
+      "high": 0.0376028806978252,
+      "low": 0.036429201376850996,
+      "close": 0.037124754593419594,
+      "volumeUsd": 4224.560385670202
     }
   ]
 }
