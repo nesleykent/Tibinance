@@ -3,8 +3,8 @@
   "provider": "ecb",
   "source": "European Central Bank via Frankfurter v2",
   "sourceUrl": "https://frankfurter.dev/",
-  "requestUrl": "https://api.frankfurter.dev/v2/providers/ecb/rates?base=EUR&quotes=BRL,USD&from=2026-12-17&to=2026-12-27",
-  "fetchedAt": "2026-12-27T22:53:22.165Z",
+  "requestUrl": "https://api.frankfurter.dev/v2/providers/ecb/rates?base=EUR&quotes=BRL,USD&from=2026-12-17&to=2026-12-29",
+  "fetchedAt": "2026-12-29T02:25:36.017Z",
   "timing": "ECB daily reference observations, normally published around 16:00 CET on working days. Exact publication time is not supplied by the API.",
   "rates": [
     {
@@ -1914,6 +1914,12 @@
       "EUR": 1,
       "BRL": 6.0418,
       "USD": 1.0695
+    },
+    {
+      "day": "2026-12-28",
+      "EUR": 1,
+      "BRL": 6.0621,
+      "USD": 1.0677
     }
   ]
 }
